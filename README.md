@@ -10,6 +10,10 @@ Using full spectrum UV lamps to treat Seasonal Affective Disorder, vitamin D syn
 
 https://www.fondriest.com/environmental-measurements/parameters/weather/photosynthetically-active-radiation/
 
+Philips has excellent whitepapers:
+
+https://www.lighting.philips.co.uk/application-areas/specialist-applications/special-lighting/various-uvb-applications/uvb-narrowband
+
 # Guides
 
 https://optimizeyourbiology.com/how-to-mimic-sunlight
