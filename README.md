@@ -69,3 +69,6 @@ https://www.amazon.de/-/en/gp/aw/d/B07YL5BXLX/ref=ox_sc_act_title_2?smid=AO867S1
 
 Any cheap lux meter is sufficiently accurate. Needs to measure atleast 0 - 30 000 lux
 
+# dermfix.fi
+
+COTS NB-UVB solution for clinical treatment of skin issues. Could be used as a baseline to calibrate COTS testing equipment for safety.
